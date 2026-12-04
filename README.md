@@ -40,4 +40,4 @@ For Rage Edition, run `python main2.py` instead.
 
 ## Status and credits
 
-Both scripts passed syntax parsing; interactive gameplay and sound have not been independently tested. This is not yet a standalone runnable repository because required game assets are missing. The original archive did not establish redistribution rights for the supplied images and audio; ensure you have permission before sharing additional assets. Credit to the original Flappy Bird game and any tutorial or third-party code used; this is an unofficial learning project, not the original game.
+Both scripts passed syntax parsing; interactive gameplay and sound have not been independently tested. This is not yet a standalone runnable repository because the required audio files are missing. The original archive did not establish redistribution rights for the supplied images and audio; ensure you have permission before sharing additional assets. Credit to the original Flappy Bird game and any tutorial or third-party code used; this is an unofficial learning project, not the original game.
