@@ -1,43 +1,137 @@
-# Flappy Bird - Python Game
+<h1 align="center">🐤 Flappy Bird</h1>
+<p align="center"><strong>Classic & Rage Edition</strong></p>
+<p align="center">A Python and Pygame desktop game with obstacle-based gameplay and humorous crash reactions.</p>
 
-An unofficial educational Flappy Bird-style desktop game built with Python and Pygame. Navigate through pipe obstacles, avoid collisions and earn points.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pygame-43853D?style=for-the-badge" alt="Pygame">
+</p>
 
-## Versions
+## About the Project
 
-- `main.py`: Classic Edition.
-- `main2.py`: Rage Edition, with humorous crash messages and additional sound effects.
+An unofficial, educational recreation of the Flappy Bird gameplay concept. Control a bird, fly through randomly positioned pipe gaps and earn points while avoiding collisions.
+
+The project explores game loops, basic physics, keyboard input, collision detection, sprite rendering and sound playback.
+
+## Game Modes
+
+| Classic Edition | Rage Edition |
+| --- | --- |
+| Run `main.py` | Run `main2.py` |
+| Traditional obstacle-based gameplay | Same gameplay with humorous crash reactions |
+| Flap, score and collision sounds | Red crash screen, random messages and an extra reply sound |
 
 ## Features
 
-- Keyboard-controlled flight, gravity and flap acceleration.
-- Random pipe obstacles.
-- Collision detection and scoring.
-- Sprite graphics and audio support.
+- Gravity and keyboard-controlled flapping
+- Randomly generated pipe obstacles
+- Real-time collision detection
+- On-screen score tracking
+- Sprite-based graphics and WAV sound effects
+- Two playable game modes
+- Return to the welcome screen after a collision
 
-## Visual preview
+## Visuals
 
-<img src="screenshots/rage-edition-preview.svg" alt="Reconstructed Rage Edition crash screen" width="230">
+<table>
+  <tr>
+    <th>Welcome artwork</th>
+    <th>Rage Edition preview</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="gallery/sprites/message.png" width="220" alt="In-game welcome artwork"></td>
+    <td align="center"><img src="screenshots/rage-edition-preview.svg" width="220" alt="Illustration of the Rage Edition crash screen"></td>
+  </tr>
+</table>
 
-This is a recreated illustration of the crash screen, not a live gameplay capture. No personal photos are included. Further gameplay previews will be added once the graphics' redistribution rights are established.
+The welcome artwork is an included game asset; the Rage Edition preview is a reconstructed illustration, not a live gameplay capture.
 
-## Run locally
+## Installation & Usage
 
-The Python source and three original sprites (1.png, 3.png and base.png) are available. The remaining sprites and audio files are **not yet included in this public repository**. To run the game, supply your own appropriately licensed compatible assets under `gallery/sprites/` and `gallery/audio/`, using the filenames referenced in the source.
+### Prerequisites
 
-From the project folder:
+- Python 3
+- Pygame 2.5 or newer (below 3)
+- A desktop environment with working display and audio support
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Kisna122/flappy-bird.git
+cd flappy-bird
+```
+
+Alternatively, download the repository ZIP from GitHub and extract it.
+
+### 2. Install dependencies
 
 ```bash
 python -m pip install -r requirements.txt
+```
+
+### 3. Run the game
+
+**Classic Edition**
+
+```bash
 python main.py
 ```
 
-For Rage Edition, run `python main2.py` instead.
+**Rage Edition**
+
+```bash
+python main2.py
+```
+
+Run these commands from the project root so the relative asset paths resolve correctly.
+
+## Controls
 
 | Key | Action |
 | --- | --- |
-| Space / Up arrow | Start or flap |
-| Escape | Quit |
+| Space | Start game / Flap |
+| Up arrow | Start game / Flap |
+| Esc | Exit |
+| Close window | Exit |
 
-## Status and credits
+## Project Structure
 
-Both scripts passed syntax parsing; interactive gameplay and sound have not been independently tested. This is not yet a standalone runnable repository because the required audio files are missing. The original archive did not establish redistribution rights for the supplied images and audio; ensure you have permission before sharing additional assets. Credit to the original Flappy Bird game and any tutorial or third-party code used; this is an unofficial learning project, not the original game.
+```text
+flappy-bird/
+├── main.py                  # Classic Edition
+├── main2.py                 # Rage Edition
+├── requirements.txt         # Pygame dependency
+├── gallery/
+│   ├── sprites/             # 17 PNG graphics
+│   └── audio/
+│       ├── die.wav
+│       ├── hit.wav
+│       ├── point.wav
+│       ├── reply.wav
+│       ├── swoosh.wav
+│       └── wing.wav
+├── screenshots/
+│   └── rage-edition-preview.svg
+├── .gitignore
+└── README.md
+```
+
+## How It Works
+
+1. Pygame loads graphics and sound assets.
+2. The welcome screen waits for keyboard input.
+3. The game loop processes input, applies gravity and moves the pipes at a target of 32 FPS.
+4. Passing a pipe increments the score; collisions end the current round.
+5. In Rage Edition, a random message and reply sound play on a red crash screen before returning to the welcome screen.
+
+## Learning Outcomes
+
+Python programming, event handling, game state, coordinate-based collision detection, random obstacle generation, image rendering and audio integration.
+
+## Project Status & Credits
+
+All 17 sprite files and all six WAV audio files are present in the repository. Both Python scripts have passed syntax parsing; live gameplay and audio playback have not been independently verified.
+
+This is an unofficial learning project inspired by Flappy Bird, originally created by Dong Nguyen. Third-party graphics, audio and any tutorial-derived code remain subject to their respective owners' terms. Asset provenance and redistribution licenses have not been independently verified; do not assume that the assets are freely licensed.
+
+<p align="center">Built for learning Python game development.</p>
